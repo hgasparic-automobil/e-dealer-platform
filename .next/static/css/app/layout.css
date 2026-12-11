@@ -3,3 +3,73 @@
   \***********************************************************************************************************************************************************************************************************************************************************/
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#18243a}header{background:#14223b;color:white;padding:20px 28px}main{max-width:1120px;margin:32px auto;padding:0 18px}.card{background:white;border:1px solid #dde3ec;border-radius:12px;padding:22px;margin:14px 0}button,select,input{padding:10px;border:1px solid #bdc7d5;border-radius:7px}button{cursor:pointer;background:#173c72;color:white}button:disabled{opacity:.5;cursor:not-allowed}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));grid-gap:16px;gap:16px}label{display:block;margin:12px 0;font-weight:600}label input{display:block;width:100%;margin-top:6px}.muted{color:#637083}.badge{background:#e7efff;padding:5px 9px;border-radius:20px}.hero{background:#dbe7fa;padding:45px 24px;border-radius:12px}a{color:#174e99}
 .workspace{display:grid;grid-template-columns:220px minmax(0,1fr);grid-gap:20px;gap:20px;max-width:1300px;margin:20px auto;padding:0 15px}.sidebar{background:#17283e;color:white;padding:20px;border-radius:12px;align-self:start}.sidebar button{display:block;width:100%;text-align:left;margin:8px 0;background:transparent;border:0}.sidebar button.current{background:#32658c}.sidebar a{color:#d7eaff}.content{min-width:0}.content h1{margin-top:0}.content label{min-width:200px;flex:1 1}.content select{display:block;width:100%;margin-top:6px}.editor{display:grid;grid-template-columns:minmax(0,1fr) 290px;grid-gap:14px;gap:14px}.web{background:white;border:1px solid #dae2ec;border-radius:12px;overflow:hidden}.webhead{padding:18px;display:flex;justify-content:space-between;gap:10px}.block{display:block;width:100%;text-align:left;border:0;border-radius:0;color:#17283e}.hero{background:#e2eef5;padding:32px 20px}.local{background:white;padding:26px 20px}.block.selected{outline:3px solid #237bb1;outline-offset:-3px}.block h2{margin:12px 0}.content input[type=checkbox]{width:auto}.content label input{width:100%}@media(max-width:760px){.workspace,.editor{grid-template-columns:1fr}.sidebar button{display:inline-block;width:auto}.sidebar{position:static}}
+/* E-DEALER VISUAL EDITOR IMPROVEMENTS */
+
+.workspace {
+  max-width: 1600px;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+}
+
+.content {
+  min-width: 0;
+  width: 100%;
+}
+
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr) !important;
+  grid-gap: 24px;
+  gap: 24px;
+  align-items: start;
+}
+
+.editor .card {
+  min-width: 0;
+  padding: 24px;
+}
+
+.editor .card label {
+  display: block;
+  width: 100%;
+  margin: 0 0 18px;
+  font-weight: 600;
+}
+
+.editor .card input,
+.editor .card textarea,
+.editor .card select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.editor .card textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.editor .web {
+  min-width: 0;
+}
+
+.editor .webhead {
+  padding: 20px;
+}
+
+@media (max-width: 1100px) {
+  .editor {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
