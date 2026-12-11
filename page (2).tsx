@@ -1,0 +1,1 @@
+import {notFound} from 'next/navigation';import Workspace from './workspace';export default async function Page({params}:{params:Promise<{brand:string}>}){const {brand}=await params;if(brand!=='citroen'&&brand!=='peugeot')notFound();return <Workspace brand={brand}/>;}
